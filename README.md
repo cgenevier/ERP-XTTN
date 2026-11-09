@@ -15,7 +15,7 @@ ERP-XTTN is a neurophysiologically-grounded, prototype-guided cross-attention mo
   - Paper: [arXiv:2606.02939](https://arxiv.org/abs/2606.02939)
   - Archived on Zenodo: [10.5281/zenodo.20497891](https://doi.org/10.5281/zenodo.20497891)
 - **[v1.0.0](https://github.com/cgenevier/ERP-XTTN/releases/tag/v1.0.0)** — Graz BCI 2026 conference implementation.
-  - Paper: Coming soon
+  - Paper: [Graz BCI 2026](https://doi.org/10.3217/978-3-99161-093-9-053)
   - Archived on Zenodo: [10.5281/zenodo.20087551](https://doi.org/10.5281/zenodo.20087551)
 
 To reproduce an earlier release, check out its tag, for example:
@@ -365,7 +365,8 @@ The earlier **v1.0.0 conference release** (*Graz BCI 2026*) is archived separate
   author={Wyman, Charlotte Genevier and Hirshfield, Leanne},
   booktitle={Proceedings of the 10th Graz Brain-Computer Interface Conference},
   year={2026},
-  note={To appear. DOI and full publication metadata will be added upon publication.}
+  doi={10.3217/978-3-99161-093-9-053},
+  url={https://doi.org/10.3217/978-3-99161-093-9-053}
 }
 
 @software{wyman2026erpxttn_code_v1,
